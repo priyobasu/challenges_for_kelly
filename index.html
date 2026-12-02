@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Python 5-Question Quick Check</title>
+    <title>Pygame Zero 5-Question Quick Check — Set 2</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Confetti & Tone.js -->
@@ -44,12 +44,12 @@
         <div class="max-w-4xl mx-auto px-4 py-3.5 sm:px-6 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-2xl bg-[#5E48C4] text-white flex items-center justify-center text-lg font-extrabold relative">
-                    <span>⚡</span>
+                    <span>🕹️</span>
                     <span class="absolute -top-1 -right-1 text-xs text-[#FFD071]">✦</span>
                 </div>
                 <div>
                     <div class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#5E48C4]">Alphagen Learning ✦</div>
-                    <h1 class="text-lg sm:text-xl font-extrabold text-[#1A1A1A] tracking-[-0.02em]">Python <span class="spark-underline">5-Question</span> Quick Check</h1>
+                    <h1 class="text-lg sm:text-xl font-extrabold text-[#1A1A1A] tracking-[-0.02em]">Pygame Zero <span class="spark-underline">5-Question</span> Quick Check</h1>
                 </div>
             </div>
 
@@ -72,242 +72,213 @@
     <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
 
         <!-- =================================================================== -->
-        <!-- QUESTION 1: PICK THE VALID VARIABLE NAMES (SIDE-BY-SIDE FEEDBACK)   -->
+        <!-- QUESTION 1: WHAT CAN WE BUILD USING PYGAME ZERO? -> 2D GAMES        -->
         <!-- =================================================================== -->
         <section id="card-q1" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">1</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Spot the Valid Variable Names</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">What Can We Build?</h2>
                 </div>
-                <span id="status-q1" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Find all 3 valid names</span>
+                <span id="status-q1" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">Click on the valid Python variable names below. Check the box on the right to see why!</p>
+            <p class="text-sm text-[#404048]">What can we build using <b>Pygame Zero</b>?</p>
 
-            <!-- Split Layout: Left = 6 Variable Buttons, Right = Live Explanation Box -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
-                <!-- Left: 6 Variables -->
-                <div class="grid grid-cols-2 gap-2.5">
-                    <button type="button" onclick="checkVar(this, true, 'Yes! Underscores (_) and numbers at the end are allowed in variable names.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        score_1
+                <!-- 4 Options -->
+                <div class="space-y-2">
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! Pygame Zero is for games, not building websites or web pages.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        A) Websites
                     </button>
-                    <button type="button" onclick="checkVar(this, false, 'Wrong! Variable names cannot start with a number (2).')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        2player
+                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! Pygame Zero is made for building fun 2D games with sprites, backgrounds, sounds, and movement!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        B) 2D Games
                     </button>
-                    <button type="button" onclick="checkVar(this, false, 'Wrong! Spaces are not allowed inside a variable name. Use an underscore (_) instead.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        my name
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! Spreadsheets are tables for numbers, not what Pygame Zero builds.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        C) Spreadsheets
                     </button>
-                    <button type="button" onclick="checkVar(this, true, 'Yes! Starting with a letter and using camelCase (highScore) is completely valid.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        highScore
-                    </button>
-                    <button type="button" onclick="checkVar(this, false, 'Wrong! Hyphens (-) are not allowed because Python thinks it is a minus sign.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        total-coins
-                    </button>
-                    <button type="button" onclick="checkVar(this, true, 'Yes! Starting with an underscore (_secret) is valid in Python.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-sm font-bold text-[#1A1A1A]">
-                        _secret
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! Pygame Zero builds 2D games, not 3D movies.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        D) 3D Movies
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q1" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
-                    <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Why?</div>
-                    <p class="text-sm text-[#404048]">Tap any variable on the left to see if it is valid and why.</p>
+                    <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
+                    <p class="text-sm text-[#404048]">Pick one of the 4 options on the left to check your answer.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 2: INPUT NOT CONVERTED TO INT                              -->
+        <!-- QUESTION 2: 3 WAYS OF ADDING COLORS IN PYGAME ZERO (MULTI-SELECT)   -->
         <!-- =================================================================== -->
         <section id="card-q2" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">2</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Fix the Number Input Bug</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">3 Ways to Add Colors</h2>
                 </div>
-                <span id="status-q2" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
+                <span id="status-q2" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick all 3 valid ways</span>
             </div>
 
-            <p class="text-sm text-[#404048]">I wanted to take two numbers as input and add them together, so I wrote this code:</p>
-
-            <!-- Code Snippet -->
-            <div class="bg-[#1A1A1A] text-[#F2F2F4] rounded-xl p-4 code-font text-xs sm:text-sm space-y-1">
-                <div><span class="text-[#FFD071]">num1</span> = input(<span class="text-emerald-300">"Enter first number: "</span>)   <span class="text-[#888896]"># Typed 5</span></div>
-                <div><span class="text-[#FFD071]">num2</span> = input(<span class="text-emerald-300">"Enter second number: "</span>)  <span class="text-[#888896]"># Typed 3</span></div>
-                <div>print(<span class="text-[#FFD071]">num1</span> + <span class="text-[#FFD071]">num2</span>)</div>
-                <div class="pt-1 text-rose-400">Output: 53   <span class="text-[#888896]"># Oh no! Why did it print 53 instead of 8?</span></div>
-            </div>
-
-            <div class="text-sm font-bold text-[#1A1A1A]">What is the error in my code?</div>
+            <p class="text-sm text-[#404048]">In Pygame Zero, what are the <b>3 valid ways</b> of adding colors? Click all three!</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
-                <!-- 4 Options -->
-                <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Not quite! print() works fine, but num1 and num2 are still text strings instead of numbers.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
-                        A) I forgot to put quotes around <code class="code-font">num1 + num2</code>
+                <!-- Left: 6 Options (3 Correct + 3 Distractors) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button type="button" onclick="checkMulti('q2', this, true, 'Yes! You can write the color name as a string, like &quot;blue&quot; or &quot;purple&quot;.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">Color Name in String</div>
+                        <div class="code-font text-[11px] text-[#5E48C4]">"blue"</div>
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! input() always saves text (string). Without int(), Python joins &quot;5&quot; and &quot;3&quot; into &quot;53&quot; instead of adding 5 + 3 = 8.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
-                        B) I did not convert the inputs using <code class="code-font font-bold">int()</code>
+                    <button type="button" onclick="checkMulti('q2', this, false, 'Wrong! A single number like 50 is not a valid color format in Pygame Zero.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">Single Number</div>
+                        <div class="code-font text-[11px] text-[#888896]">50</div>
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Incorrect! The + symbol adds numbers, but only when the values are converted to integers first.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
-                        C) I should use <code class="code-font">*</code> instead of <code class="code-font">+</code> to add numbers
+                    <button type="button" onclick="checkMulti('q2', this, true, 'Yes! You can use a Hex Code string starting with #, like &quot;#5E48C4&quot;.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">Hex Code</div>
+                        <div class="code-font text-[11px] text-[#5E48C4]">"#5E48C4"</div>
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Incorrect! Variable names like num1 and num2 are completely valid in Python.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
-                        D) <code class="code-font">num1</code> and <code class="code-font">num2</code> are invalid variable names
+                    <button type="button" onclick="checkMulti('q2', this, false, 'Wrong! True or False (Boolean) cannot be used as a color.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">True / False</div>
+                        <div class="code-font text-[11px] text-[#888896]">True</div>
+                    </button>
+                    <button type="button" onclick="checkMulti('q2', this, true, 'Yes! You can use RGB values — three numbers for Red, Green, and Blue like (255, 208, 113).')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">RGB Values</div>
+                        <div class="code-font text-[11px] text-[#5E48C4]">(255, 208, 113)</div>
+                    </button>
+                    <button type="button" onclick="checkMulti('q2', this, false, 'Wrong! An empty list [] does not represent a color in Pygame Zero.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
+                        <div class="text-xs sm:text-sm font-bold text-[#1A1A1A]">Empty List</div>
+                        <div class="code-font text-[11px] text-[#888896]">[]</div>
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q2" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
-                    <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Choose one of the 4 options on the left to check your answer.</p>
+                    <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Why?</div>
+                    <p class="text-sm text-[#404048]">Tap all 3 ways you can write a color in Pygame Zero.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 3: MODULUS OPERATOR FOR REMAINDER                          -->
+        <!-- QUESTION 3: WHAT DO THE TWO VALUES IN .pos = ( , ) MEAN? -> X & Y   -->
         <!-- =================================================================== -->
         <section id="card-q3" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">3</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Find the Remainder Operator</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Placing an Actor with <code class="code-font text-[#5E48C4]">.pos</code></h2>
                 </div>
                 <span id="status-q3" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <div class="text-sm text-[#404048] space-y-1.5">
-                <p>I want to find the <b>remainder</b> when dividing one number by another:</p>
-                <div class="bg-[#F5F4FF] border border-[#EAE7FE] rounded-xl p-3 code-font text-xs sm:text-sm text-[#1A1A1A] space-y-1">
-                    <div>• If I divide <b>10</b> by <b>2</b> ➔ Output is <b class="text-[#5E48C4]">0</b> (no remainder)</div>
-                    <div>• If I divide <b>11</b> by <b>2</b> ➔ Output is <b class="text-[#5E48C4]">1</b> (1 left over)</div>
-                </div>
-                <p class="font-bold text-[#1A1A1A] pt-1">Which operator should I use?</p>
-            </div>
+            <p class="text-sm text-[#404048]">To place an actor on the screen, we write <code class="code-font font-bold bg-[#F5F4FF] px-1.5 py-0.5 rounded">player.pos = (200, 300)</code>. What do the <b>two values</b> inside the brackets mean?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
-                <div class="grid grid-cols-2 gap-2.5">
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! / is normal division. 11 / 2 gives 5.5, not the remainder 1.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
-                        <div class="code-font text-base font-extrabold text-[#1A1A1A]">/</div>
-                        <div class="text-xs text-[#404048]">Division</div>
+                <div class="space-y-2">
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! .pos sets where the actor sits on the screen, not its width and height.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        A) Width and Height of the actor
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! // is floor division. 11 // 2 gives 5 (the quotient), not the remainder.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
-                        <div class="code-font text-base font-extrabold text-[#1A1A1A]">//</div>
-                        <div class="text-xs text-[#404048]">Floor Division</div>
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! .pos does not control speed or score; it places the actor at a spot on the screen.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        B) Speed and Score of the actor
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! % is the Modulus operator. It returns only the remainder: 10 % 2 = 0 and 11 % 2 = 1.')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
-                        <div class="code-font text-base font-extrabold text-[#1A1A1A]">%</div>
-                        <div class="text-xs text-[#404048]">Modulus</div>
+                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! The first number is the X position (left-to-right) and the second number is the Y position (top-to-bottom)!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        C) X and Y position on the screen
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! ** is the power operator. 11 ** 2 gives 121 (11 squared).')" class="opt-btn p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-left">
-                        <div class="code-font text-base font-extrabold text-[#1A1A1A]">**</div>
-                        <div class="text-xs text-[#404048]">Power</div>
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! .pos is for screen coordinates, not timer or lives.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        D) Timer and Lives
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q3" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Click the operator that gives the leftover remainder.</p>
+                    <p class="text-sm text-[#404048]">Choose what the two numbers in <code class="code-font">.pos = (x, y)</code> represent.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 4: MORE THAN TWO OUTCOMES -> IF / ELIF                     -->
+        <!-- QUESTION 4: MOVING ACTOR TO THE LEFT SIDE -> X VALUE CHANGES        -->
         <!-- =================================================================== -->
         <section id="card-q4" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">4</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">More Than Two Outcomes</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Moving an Actor to the Left Side</h2>
                 </div>
                 <span id="status-q4" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">I am checking a condition that has <b>more than two outcomes</b> (for example: Gold medal, Silver medal, or Bronze medal). Which statements should I use?</p>
+            <p class="text-sm text-[#404048]">If I want to place or move an actor toward the <b>left side</b> of the screen, which value will change?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! A single if only checks 1 condition with 1 outcome.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        Only if
+                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! The X value controls left and right movement. Making X smaller moves the actor toward the left side!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        A) The X value will change
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! if and else handle only TWO outcomes (True or False).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        if and else
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! The Y value moves an actor up and down, not left and right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        B) The Y value will change
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! Use if and elif (short for else if) whenever you need to check multiple conditions with 3 or more outcomes.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        if and elif (with else)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! Changing the color does not move the actor to the left side of the screen.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        C) The Color value will change
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! print and input show and take data; they do not check conditions.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        input and print
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! One coordinate definitely changes when moving left — it is the horizontal X value!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
+                        D) Neither X nor Y changes
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q4" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the right pair for handling 3 or more choices.</p>
+                    <p class="text-sm text-[#404048]">Pick which coordinate controls left-and-right position.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 5: WRITE ONCE, REUSE AGAIN & AGAIN -> FUNCTION + SNIPPET   -->
+        <!-- QUESTION 5: FUNCTION WHERE WE FILL SCREEN WITH COLOR -> draw()      -->
         <!-- =================================================================== -->
         <section id="card-q5" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">5</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Write Once, Use Again and Again</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Function to Fill Screen Color</h2>
                 </div>
                 <span id="status-q5" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">I want to write a block of code <b>one time</b> and reuse it <b>again and again</b> anywhere in my program. What should I use?</p>
+            <p class="text-sm text-[#404048]">What is the name of the function where we fill the screen with a color using <code class="code-font bg-[#F5F4FF] px-1.5 rounded">screen.fill(...)</code>?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! A variable only stores a single value like a number or word, not reusable steps of code.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
-                        A Variable
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! update() handles movement and game logic, not filling the screen with color.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) update()
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! A Function lets you write code once using def and call it as many times as you want!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
-                        A Function
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! color() is not the built-in Pygame Zero function for drawing the screen.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) color()
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! An if-else block only makes a decision; it does not save code to call later.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
-                        An if-else statement
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! start() is not a Pygame Zero screen-drawing function.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) start()
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! input() only asks the user to type something once.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-bold">
-                        An input() statement
+                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! Inside def draw(): we use screen.fill(...) to paint the background color and actor.draw() to show our sprites!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) draw()
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q5" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Choose the tool made for reusable code.</p>
+                    <p class="text-sm text-[#404048]">Pick the function used to color and draw the game screen.</p>
                 </div>
-            </div>
-
-            <!-- Hidden Function Example Snippet (Revealed when Q5 is answered correctly) -->
-            <div id="q5-snippet-box" class="hidden rounded-2xl border-2 border-[#5E48C4] bg-[#F5F4FF] p-4 space-y-2.5">
-                <div class="text-xs font-extrabold uppercase tracking-wider text-[#5E48C4]">✦ Example: Defining & Calling a Function 3 Times</div>
-                <pre class="bg-[#1A1A1A] text-[#F2F2F4] rounded-xl p-4 code-font text-xs sm:text-sm overflow-x-auto leading-relaxed"><code><span class="text-[#888896]"># 1. Define the function once with parameter 'name'</span>
-<span class="text-fuchsia-400">def</span> <span class="text-[#FFD071]">greet</span>(name):
-    print(<span class="text-emerald-300">"Hello"</span>, name)
-
-<span class="text-[#888896]"># 2. Call it again and again with different names!</span>
-<span class="text-[#FFD071]">greet</span>(<span class="text-emerald-300">"Aarav"</span>)   <span class="text-[#888896]"># Output: Hello Aarav</span>
-<span class="text-[#FFD071]">greet</span>(<span class="text-emerald-300">"Maya"</span>)    <span class="text-[#888896]"># Output: Hello Maya</span>
-<span class="text-[#FFD071]">greet</span>(<span class="text-emerald-300">"Rohan"</span>)   <span class="text-[#888896]"># Output: Hello Rohan</span></code></pre>
             </div>
         </section>
 
@@ -322,9 +293,9 @@
             <div class="inline-block bg-[#EAE7FE] text-[#5E48C4] font-bold text-xs px-3.5 py-1 rounded-full">
                 5 / 5 Questions Solved!
             </div>
-            <h3 class="text-2xl font-extrabold text-[#1A1A1A]">Awesome Focus!</h3>
+            <h3 class="text-2xl font-extrabold text-[#1A1A1A]">Awesome Work!</h3>
             <p class="text-sm sm:text-base text-[#404048] font-medium leading-relaxed">
-                You nailed variables, integer inputs, modulus remainders, elif conditions, and functions!
+                You know 2D games, the 3 color formats, X & Y coordinates in .pos, and draw()!
             </p>
             <div class="pt-2 flex justify-center gap-3">
                 <button type="button" onclick="fireConfetti()" class="px-5 py-2.5 rounded-xl bg-[#5E48C4] hover:bg-[#4A3AAD] text-white font-bold text-sm transition">
@@ -339,7 +310,7 @@
 
     <script>
         let synth = null;
-        let validVarsClicked = 0;
+        let q2CorrectCount = 0;
         const solved = { q1: false, q2: false, q3: false, q4: false, q5: false };
         let celebrated = false;
 
@@ -366,42 +337,43 @@
             } catch (e) {}
         }
 
-        // Question 1: Multi-select valid variables with live right-side explanation
-        function checkVar(btn, isValid, reason) {
-            const fb = document.getElementById('fb-q1');
+        // Question 2: Multi-select 3 color formats
+        function checkMulti(qKey, btn, isValid, reason) {
+            const fb = document.getElementById(`fb-${qKey}`);
             if (isValid) {
                 if (!btn.dataset.done) {
                     btn.dataset.done = "true";
-                    validVarsClicked++;
-                    btn.className = "opt-btn p-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 code-font text-sm font-bold text-emerald-900";
-                    btn.innerHTML += " ✅";
+                    q2CorrectCount++;
+                    btn.className = "opt-btn p-3 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-left";
+                    const titleEl = btn.querySelector('div:first-child');
+                    if (titleEl) titleEl.innerHTML += " ✅";
                 }
                 fb.className = "rounded-xl border-2 border-emerald-400 bg-emerald-50/70 p-4 flex flex-col justify-center";
-                fb.innerHTML = `<div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">✅ Correct!</div><p class="text-sm font-medium text-emerald-950">${reason}</p>`;
+                fb.innerHTML = `<div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">✅ Correct! (${q2CorrectCount} of 3 found)</div><p class="text-sm font-medium text-emerald-950">${reason}</p>`;
                 playTone(["E5", "G5"]);
 
-                if (validVarsClicked === 3 && !solved.q1) {
-                    solved.q1 = true;
-                    const st = document.getElementById('status-q1');
+                if (q2CorrectCount === 3 && !solved[qKey]) {
+                    solved[qKey] = true;
+                    const st = document.getElementById(`status-${qKey}`);
                     st.innerText = "Completed ✓";
                     st.className = "text-xs font-bold px-3 py-1 rounded-full bg-[#FFD071] text-[#1A1A1A]";
                     updateOverall();
                 }
             } else {
-                btn.className = "opt-btn p-3 rounded-xl border-2 border-rose-400 bg-rose-50 code-font text-sm font-bold text-rose-900";
-                if (!btn.innerHTML.includes("❌")) btn.innerHTML += " ❌";
+                btn.className = "opt-btn p-3 rounded-xl border-2 border-rose-400 bg-rose-50 text-left";
+                const titleEl = btn.querySelector('div:first-child');
+                if (titleEl && !titleEl.innerHTML.includes("❌")) titleEl.innerHTML += " ❌";
                 fb.className = "rounded-xl border-2 border-rose-400 bg-rose-50/70 p-4 flex flex-col justify-center";
                 fb.innerHTML = `<div class="text-xs font-extrabold uppercase tracking-wider text-rose-700 mb-1">❌ Incorrect</div><p class="text-sm font-medium text-rose-950">${reason}</p>`;
                 playTone(["B3"]);
             }
         }
 
-        // Questions 2 to 5: Single-choice with instant right-side explanation
+        // Single-choice MCQ questions
         function checkMCQ(qKey, btn, isCorrect, explanation) {
             const fb = document.getElementById(`fb-${qKey}`);
             const section = document.getElementById(`card-${qKey}`);
 
-            // Reset neutral look on sibling buttons unless already marked wrong
             section.querySelectorAll('.opt-btn').forEach(b => {
                 if (b.dataset.correct === "true") return;
                 if (b !== btn && !b.dataset.wrong) {
@@ -417,11 +389,6 @@
                 fb.className = "rounded-xl border-2 border-emerald-400 bg-emerald-50/70 p-4 flex flex-col justify-center";
                 fb.innerHTML = `<div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 mb-1">✅ Yes! Why it's right:</div><p class="text-sm font-medium text-emerald-950">${explanation}</p>`;
                 playTone(["D5", "F#5", "A5"]);
-
-                // Reveal function snippet on Q5
-                if (qKey === 'q5') {
-                    document.getElementById('q5-snippet-box').classList.remove('hidden');
-                }
 
                 if (!solved[qKey]) {
                     solved[qKey] = true;
