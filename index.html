@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pygame Zero 5-Question Quick Check — Set 3</title>
+    <title>Pygame Zero 5-Question Quick Check — Set 4</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Confetti & Tone.js -->
@@ -44,7 +44,7 @@
         <div class="max-w-4xl mx-auto px-4 py-3.5 sm:px-6 flex flex-wrap items-center justify-between gap-3">
             <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-2xl bg-[#5E48C4] text-white flex items-center justify-center text-lg font-extrabold relative">
-                    <span>🕹️</span>
+                    <span>🎮</span>
                     <span class="absolute -top-1 -right-1 text-xs text-[#FFD071]">✦</span>
                 </div>
                 <div>
@@ -72,33 +72,33 @@
     <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
 
         <!-- =================================================================== -->
-        <!-- QUESTION 1: RESIZING AN ACTOR -> pygame.transform.scale()           -->
+        <!-- QUESTION 1: KEYWORD FOR BUTTON S -> keyboard.s                      -->
         <!-- =================================================================== -->
         <section id="card-q1" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">1</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Resizing an Actor</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Keyword for the S Button</h2>
                 </div>
                 <span id="status-q1" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">What is the syntax for <b>resizing an actor's image</b> in Pygame?</p>
+            <p class="text-sm text-[#404048]">What is the keyword to check if the <b>S</b> button is pressed in Pygame Zero?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! actor.resize() is not a built-in function in Pygame Zero.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) actor.resize()
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! S_key is not valid Pygame Zero syntax; we use keyboard followed by a dot and lowercase s.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) S_key
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! screen.size() does not resize an actor image.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) screen.size()
+                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! In Pygame Zero, we use keyboard.s (with lowercase s) to check if the S button is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) keyboard.s
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! We use pygame.transform.scale() to resize an actor\'s surface to a new (width, height)!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) pygame.transform.scale()
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! key.S is not valid syntax; Pygame Zero uses keyboard.s with lowercase s.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) key.S
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! image.zoom() is not a valid Pygame syntax.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) image.zoom()
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! button_s is not a built-in Pygame Zero keyboard check.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) button_s
                     </button>
                 </div>
 
@@ -112,160 +112,160 @@
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 2: PREFERRED IMAGE FORMAT FOR ACTORS -> .png               -->
+        <!-- QUESTION 2: PRESS D TO MOVE RIGHT -> actor.x += 5                   -->
         <!-- =================================================================== -->
         <section id="card-q2" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">2</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Best Image Format for Actors</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Moving to the Right Side</h2>
                 </div>
                 <span id="status-q2" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">Which image format do we prefer for <b>actors</b> in Pygame Zero?</p>
+            <p class="text-sm text-[#404048]">If I press the <b>D</b> button and want my actor to move to the <b>right side</b> of the screen, which code should I use?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! .jpg images do not support transparent backgrounds, so a white box appears around your actor.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) .jpg
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from x (actor.x -= 5) moves the actor to the LEFT side, not the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) actor.x -= 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! We prefer .png images because they support transparent backgrounds and work smoothly in Pygame Zero!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) .png
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Increasing y (actor.y += 5) moves the actor DOWN the screen, not to the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) actor.y += 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! .txt is a plain text document, not an image file.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) .txt
+                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! Adding to x (actor.x += 5) increases the horizontal position and moves the actor smoothly to the right!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) actor.x += 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! .mp3 is an audio/sound file, not a sprite image.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) .mp3
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from y (actor.y -= 5) moves the actor UP the screen, not to the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) actor.y -= 5
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q2" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the image file extension used for game sprites.</p>
+                    <p class="text-sm text-[#404048]">Choose the line of code that moves the actor right.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 3: DRAW A LINE SYNTAX -> screen.draw.line()                -->
+        <!-- QUESTION 3: FUNCTION FOR KEY CONTROLS -> update()                   -->
         <!-- =================================================================== -->
         <section id="card-q3" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">3</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Drawing a Line on Screen</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Where to Code Key Controls</h2>
                 </div>
                 <span id="status-q3" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">To draw a straight line in Pygame Zero, which syntax do we use inside <code class="code-font font-bold bg-[#F5F4FF] px-1.5 py-0.5 rounded">draw()</code>?</p>
+            <p class="text-sm text-[#404048]">Under which function do we write the code for continuous <b>key controls</b> and actor movement?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! line.draw() is not valid Pygame Zero syntax.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) line.draw()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! draw() is only for painting visuals onto the screen, not checking keyboard movement.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) draw()
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! screen.fill() fills the entire screen with one color, not a line.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) screen.fill()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! start() is not a built-in Pygame Zero game loop function.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) start()
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! actor.line() does not exist in Pygame Zero.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) actor.line()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! move() is not the special Pygame Zero function that runs every frame.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) move()
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! We use screen.draw.line((x1, y1), (x2, y2), color) to draw a line between two points!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) screen.draw.line()
+                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! Pygame Zero runs update() 60 times every second, making it the perfect place to check keys and move actors!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) update()
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q3" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the command that draws a line on the screen.</p>
+                    <p class="text-sm text-[#404048]">Pick the function that handles key presses and movement.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 4: FOLDER NAME FOR ACTOR IMAGES -> images                  -->
+        <!-- QUESTION 4: TOP-LEFT CORNER COORDINATES -> (0, 0)                   -->
         <!-- =================================================================== -->
         <section id="card-q4" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">4</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Folder for Actor Pictures</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Top-Left Corner Coordinates</h2>
                 </div>
                 <span id="status-q4" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">What is the exact name of the folder where we store pictures in Pygame Zero so they can be used as an <b>Actor</b>?</p>
+            <p class="text-sm text-[#404048]">What are the <code class="code-font bg-[#F5F4FF] px-1.5 rounded">(x, y)</code> coordinate values of the <b>top-left corner</b> of a Pygame Zero game canvas?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! Pygame Zero automatically looks inside a lowercase folder named images for all Actor pictures!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) images
+                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! In Pygame Zero, the origin (0, 0) is right at the very top-left corner of the window!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) (0, 0)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! Pygame Zero specifically requires the folder to be named images, not sprites.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) sprites
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (100, 100) is shifted inward from the top-left corner, not at the very edge.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) (100, 100)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! pictures is not recognized automatically by Pygame Zero; it must be images.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) pictures
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (WIDTH, HEIGHT) is the bottom-right corner of the game window, not the top-left.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) (WIDTH, HEIGHT)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! actors is not the folder name; Pygame Zero looks inside images.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) actors
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (1, 1) is 1 pixel away from the corner; computer screens start counting at (0, 0).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) (1, 1)
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q4" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the folder name that Pygame Zero looks for.</p>
+                    <p class="text-sm text-[#404048]">Pick the coordinates where X and Y both begin.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 5: HOW DO WE RUN A PYGAME ZERO FILE -> pgzrun filename.py  -->
+        <!-- QUESTION 5: PYTHON CONCEPT TO CHECK KEY PRESS -> if                 -->
         <!-- =================================================================== -->
         <section id="card-q5" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">5</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Running a Pygame Zero Game</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Checking If a Key Is Pressed</h2>
                 </div>
                 <span id="status-q5" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">How do we run a Pygame Zero file (for example, <code class="code-font bg-[#F5F4FF] px-1.5 rounded">game.py</code>) in the terminal?</p>
+            <p class="text-sm text-[#404048]">To check whether a particular key is pressed or not, which <b>Python concept</b> do we use?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! start game.py is not the Pygame Zero runner command.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) start game.py
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! print() only displays text in the console; it does not check if a key is pressed.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) print()
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! We type pgzrun followed by the file name (e.g., pgzrun game.py) in the terminal to launch the game!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) pgzrun game.py
+                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! We use an if condition (for example: if keyboard.d: or if keyboard[keys.K_s]:) to check if a key is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) if (Conditional statement)
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! play game.py will give an error in the terminal; we use pgzrun.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) play game.py
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! A list stores multiple items, not a True/False check for a key press.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) list [ ]
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! open game.py does not launch the Pygame Zero game window.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) open game.py
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! input() pauses the program to type in the terminal, not live keyboard controls.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) input()
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q5" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the terminal command used to start the game.</p>
+                    <p class="text-sm text-[#404048]">Pick the Python concept used to check if a key is pressed.</p>
                 </div>
             </div>
         </section>
@@ -283,7 +283,7 @@
             </div>
             <h3 class="text-2xl font-extrabold text-[#1A1A1A]">Awesome Work!</h3>
             <p class="text-sm sm:text-base text-[#404048] font-medium leading-relaxed">
-                You know pygame.transform.scale(), .png images, screen.draw.line(), the images folder, and pgzrun!
+                You know keyboard.s, actor.x += 5, update(), (0, 0), and using if for keyboard controls!
             </p>
             <div class="pt-2 flex justify-center gap-3">
                 <button type="button" onclick="fireConfetti()" class="px-5 py-2.5 rounded-xl bg-[#5E48C4] hover:bg-[#4A3AAD] text-white font-bold text-sm transition">
