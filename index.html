@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pygame Zero 5-Question Quick Check — Set 4</title>
+    <title>Pygame Zero 5-Question Quick Check — Set 5</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Confetti & Tone.js -->
@@ -72,33 +72,33 @@
     <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
 
         <!-- =================================================================== -->
-        <!-- QUESTION 1: KEYWORD FOR BUTTON S -> keyboard.s                      -->
+        <!-- QUESTION 1: KEYWORD TO CHECK UP BUTTON -> keyboard.up               -->
         <!-- =================================================================== -->
         <section id="card-q1" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">1</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Keyword for the S Button</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Keyword for the Up Button</h2>
                 </div>
                 <span id="status-q1" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">What is the keyword to check if the <b>S</b> button is pressed in Pygame Zero?</p>
+            <p class="text-sm text-[#404048]">What is the keyword to check if the <b>Up arrow button</b> is pressed in Pygame Zero?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! S_key is not valid Pygame Zero syntax; we use keyboard followed by a dot and lowercase s.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) S_key
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! up_key is not valid Pygame Zero syntax; we use keyboard followed by a dot and up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) up_key
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! In Pygame Zero, we use keyboard.s (with lowercase s) to check if the S button is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) keyboard.s
+                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! In Pygame Zero, we use keyboard.up (with lowercase up) to check if the Up arrow key is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) keyboard.up
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! key.S is not valid syntax; Pygame Zero uses keyboard.s with lowercase s.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) key.S
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! key.UP is not valid Pygame Zero syntax; use keyboard.up instead.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) key.UP
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! button_s is not a built-in Pygame Zero keyboard check.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) button_s
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! button.up is not a built-in Pygame Zero keyboard check.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) button.up
                     </button>
                 </div>
 
@@ -112,160 +112,160 @@
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 2: PRESS D TO MOVE RIGHT -> actor.x += 5                   -->
+        <!-- QUESTION 2: CODE FOR ACTOR MOVING UP -> actor.y -= 5                -->
         <!-- =================================================================== -->
         <section id="card-q2" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">2</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Moving to the Right Side</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Moving the Actor Up</h2>
                 </div>
                 <span id="status-q2" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">If I press the <b>D</b> button and want my actor to move to the <b>right side</b> of the screen, which code should I use?</p>
+            <p class="text-sm text-[#404048]">Once I press the <b>Up</b> button, the character should <b>move up</b> on the screen. What should be the code?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from x (actor.x -= 5) moves the actor to the LEFT side, not the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) actor.x -= 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Adding to y (actor.y += 5) moves the actor DOWN the screen because y = 0 is at the top.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) actor.y += 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Increasing y (actor.y += 5) moves the actor DOWN the screen, not to the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) actor.y += 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from x (actor.x -= 5) moves the actor LEFT, not up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) actor.x -= 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! Adding to x (actor.x += 5) increases the horizontal position and moves the actor smoothly to the right!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) actor.x += 5
+                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! Since y = 0 is at the top of the screen, subtracting from y (actor.y -= 5) moves the actor UP!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) actor.y -= 5
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from y (actor.y -= 5) moves the actor UP the screen, not to the right.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) actor.y -= 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Adding to x (actor.x += 5) moves the actor RIGHT, not up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) actor.x += 5
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q2" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Choose the line of code that moves the actor right.</p>
+                    <p class="text-sm text-[#404048]">Choose the line of code that moves the actor upward.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 3: FUNCTION FOR KEY CONTROLS -> update()                   -->
+        <!-- QUESTION 3: WRAP AROUND FROM LEFT TO RIGHT SIDE                     -->
         <!-- =================================================================== -->
         <section id="card-q3" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">3</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Where to Code Key Controls</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Wrap Around: Left Edge to Right Side</h2>
                 </div>
                 <span id="status-q3" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">Under which function do we write the code for continuous <b>key controls</b> and actor movement?</p>
+            <p class="text-sm text-[#404048]">If a character moves past the <b>left edge</b> of the screen and should reappear on the <b>right side</b>, what is the correct condition and statement?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! draw() is only for painting visuals onto the screen, not checking keyboard movement.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) draw()
+                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! When the actor goes past the left edge (< 0), setting its position to WIDTH teleports it back to the right edge!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
+                        A) if actor.right &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.left = WIDTH
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! start() is not a built-in Pygame Zero game loop function.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) start()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! Checking > WIDTH checks the right edge, not when the actor leaves the left side (< 0).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
+                        B) if actor.left &gt; WIDTH:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.right = 0
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! move() is not the special Pygame Zero function that runs every frame.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) move()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! actor.y and HEIGHT control top-and-bottom wrapping, not left-to-right wrapping.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
+                        C) if actor.y &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.y = HEIGHT
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! Pygame Zero runs update() 60 times every second, making it the perfect place to check keys and move actors!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) update()
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! Setting actor.left = 0 keeps it stuck on the left edge instead of appearing on the right side (WIDTH).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
+                        D) if actor.right &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.left = 0
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q3" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the function that handles key presses and movement.</p>
+                    <p class="text-sm text-[#404048]">Choose the <code class="code-font">if</code> condition that wraps the actor from left (<code class="code-font">0</code>) to right (<code class="code-font">WIDTH</code>).</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 4: TOP-LEFT CORNER COORDINATES -> (0, 0)                   -->
+        <!-- QUESTION 4: DRAW A SQUARE WITH PARAMETER NAMES (NO VALUES)          -->
         <!-- =================================================================== -->
         <section id="card-q4" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">4</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Top-Left Corner Coordinates</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Drawing a Square </h2>
                 </div>
                 <span id="status-q4" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">What are the <code class="code-font bg-[#F5F4FF] px-1.5 rounded">(x, y)</code> coordinate values of the <b>top-left corner</b> of a Pygame Zero game canvas?</p>
+            <p class="text-sm text-[#404048]">To draw a square (or rectangle) in Pygame Zero, what is the correct statement showing the <b>parameter names</b>?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! In Pygame Zero, the origin (0, 0) is right at the very top-left corner of the window!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) (0, 0)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! screen.draw.square() does not exist in Pygame Zero — we use Rect(x, y, width, height) with equal width and height.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) screen.draw.square(x, y, size, color)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (100, 100) is shifted inward from the top-left corner, not at the very edge.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) (100, 100)
+                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! We pass Rect(x, y, width, height) (where width and height are equal for a square) and color to screen.draw.rect()!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) screen.draw.rect(Rect(x, y, width, height), color)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (WIDTH, HEIGHT) is the bottom-right corner of the game window, not the top-left.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) (WIDTH, HEIGHT)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! screen.draw.circle() uses (x, y), radius, and color — not a square.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) screen.draw.circle((x, y), radius, color)
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! (1, 1) is 1 pixel away from the corner; computer screens start counting at (0, 0).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) (1, 1)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! draw.box() is not valid Pygame Zero syntax; use screen.draw.rect(Rect(x, y, width, height), color).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) draw.box(x, y, side, color)
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q4" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the coordinates where X and Y both begin.</p>
+                    <p class="text-sm text-[#404048]">Pick the syntax with the right parameter names for drawing a square/rectangle.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 5: PYTHON CONCEPT TO CHECK KEY PRESS -> if                 -->
+        <!-- QUESTION 5: COORDINATE VALUE OF ACTOR'S LEFT SIDE -> actor.left     -->
         <!-- =================================================================== -->
         <section id="card-q5" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">5</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Checking If a Key Is Pressed</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Actor's Left Edge Coordinate</h2>
                 </div>
                 <span id="status-q5" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">To check whether a particular key is pressed or not, which <b>Python concept</b> do we use?</p>
+            <p class="text-sm text-[#404048]">Which keyword/property do we use to check the coordinate value of an <b>actor's left side</b>?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! print() only displays text in the console; it does not check if a key is pressed.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) print()
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.x gives the horizontal center of the actor, not its left edge.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) actor.x
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! We use an if condition (for example: if keyboard.d: or if keyboard[keys.K_s]:) to check if a key is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) if (Conditional statement)
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.right gives the coordinate of the actor\'s right edge, not the left side.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) actor.right
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! A list stores multiple items, not a True/False check for a key press.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) list [ ]
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.top gives the top edge Y coordinate of the actor.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) actor.top
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! input() pauses the program to type in the terminal, not live keyboard controls.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) input()
+                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! actor.left directly gives the X coordinate of the actor\'s left edge!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) actor.left
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q5" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the Python concept used to check if a key is pressed.</p>
+                    <p class="text-sm text-[#404048]">Pick the property that gives the actor's left edge position.</p>
                 </div>
             </div>
         </section>
@@ -283,7 +283,7 @@
             </div>
             <h3 class="text-2xl font-extrabold text-[#1A1A1A]">Awesome Work!</h3>
             <p class="text-sm sm:text-base text-[#404048] font-medium leading-relaxed">
-                You know keyboard.s, actor.x += 5, update(), (0, 0), and using if for keyboard controls!
+                You know keyboard.up, actor.y -= 5, screen wrap-around, Rect parameters, and actor.left!
             </p>
             <div class="pt-2 flex justify-center gap-3">
                 <button type="button" onclick="fireConfetti()" class="px-5 py-2.5 rounded-xl bg-[#5E48C4] hover:bg-[#4A3AAD] text-white font-bold text-sm transition">
