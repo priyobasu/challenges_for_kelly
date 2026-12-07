@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pygame Zero 5-Question Quick Check — Set 5</title>
+    <title>Pygame Zero 5-Question Quick Check — Set 6</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Confetti & Tone.js -->
@@ -72,33 +72,33 @@
     <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-6 space-y-6">
 
         <!-- =================================================================== -->
-        <!-- QUESTION 1: KEYWORD TO CHECK UP BUTTON -> keyboard.up               -->
+        <!-- QUESTION 1: FUNCTION TO CHECK COLLISION -> colliderect()            -->
         <!-- =================================================================== -->
         <section id="card-q1" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">1</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Keyword for the Up Button</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Checking Actor Collision</h2>
                 </div>
                 <span id="status-q1" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">What is the keyword to check if the <b>Up arrow button</b> is pressed in Pygame Zero?</p>
+            <p class="text-sm text-[#404048]">Which function helps me check if <b>two actors are colliding</b> with each other in Pygame Zero?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! up_key is not valid Pygame Zero syntax; we use keyboard followed by a dot and up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) up_key
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! touch() is not a built-in collision function in Pygame Zero.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) touch()
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! In Pygame Zero, we use keyboard.up (with lowercase up) to check if the Up arrow key is pressed!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) keyboard.up
+                    <button type="button" onclick="checkMCQ('q1', this, true, 'Correct! We use actor1.colliderect(actor2) to check if two actors are touching or colliding!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) colliderect()
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! key.UP is not valid Pygame Zero syntax; use keyboard.up instead.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) key.UP
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! hit() is not valid Pygame Zero syntax; we use colliderect().')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) hit()
                     </button>
-                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! button.up is not a built-in Pygame Zero keyboard check.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) button.up
+                    <button type="button" onclick="checkMCQ('q1', this, false, 'Wrong! overlap() is not the Pygame Zero function for actor collision; use colliderect().')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) overlap()
                     </button>
                 </div>
 
@@ -112,160 +112,154 @@
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 2: CODE FOR ACTOR MOVING UP -> actor.y -= 5                -->
+        <!-- QUESTION 2: WHICH FUNCTION TO CHECK COLLISIONS IN -> update()       -->
         <!-- =================================================================== -->
         <section id="card-q2" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">2</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Moving the Actor Up</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Where to Check Collisions</h2>
                 </div>
                 <span id="status-q2" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">Once I press the <b>Up</b> button, the character should <b>move up</b> on the screen. What should be the code?</p>
+            <p class="text-sm text-[#404048]">Under which function are we supposed to check if <b>two actors are colliding</b>?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Adding to y (actor.y += 5) moves the actor DOWN the screen because y = 0 is at the top.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) actor.y += 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! draw() is only for painting visuals onto the screen, not checking game collisions.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) draw()
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Subtracting from x (actor.x -= 5) moves the actor LEFT, not up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) actor.x -= 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! start() is not a built-in Pygame Zero game loop function.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) start()
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! Since y = 0 is at the top of the screen, subtracting from y (actor.y -= 5) moves the actor UP!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) actor.y -= 5
+                    <button type="button" onclick="checkMCQ('q2', this, true, 'Correct! Because actors move every frame inside update(), we check collisions inside update() as well!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) update()
                     </button>
-                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! Adding to x (actor.x += 5) moves the actor RIGHT, not up.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) actor.x += 5
+                    <button type="button" onclick="checkMCQ('q2', this, false, 'Wrong! screen.fill() only paints a background color; it does not check collisions.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) screen.fill()
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q2" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Choose the line of code that moves the actor upward.</p>
+                    <p class="text-sm text-[#404048]">Pick the function where continuous game checks happen.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 3: WRAP AROUND FROM LEFT TO RIGHT SIDE                     -->
+        <!-- QUESTION 3: TRUE OR FALSE — ACTOR-ACTOR VS ACTOR-RECT COLLISION     -->
         <!-- =================================================================== -->
         <section id="card-q3" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">3</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Wrap Around: Left Edge to Right Side</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">True or False: Collision Function</h2>
                 </div>
-                <span id="status-q3" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
+                <span id="status-q3" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">True or False</span>
             </div>
 
-            <p class="text-sm text-[#404048]">If a character moves past the <b>left edge</b> of the screen and should reappear on the <b>right side</b>, what is the correct condition and statement?</p>
+            <p class="text-sm text-[#404048]">State <b>True</b> or <b>False</b>: The function used to check if <b>two actors collide</b> with each other and the function used to check if an <b>actor and a rectangle collide</b> are the exact same function (<code class="code-font font-bold text-[#5E48C4]">colliderect()</code>).</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
-                <!-- 4 Options -->
-                <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct! When the actor goes past the left edge (< 0), setting its position to WIDTH teleports it back to the right edge!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
-                        A) if actor.right &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.left = WIDTH
+                <!-- 2 Options (True / False) -->
+                <div class="grid grid-cols-2 gap-3">
+                    <button type="button" onclick="checkMCQ('q3', this, true, 'Correct — True! Both actor1.colliderect(actor2) and actor.colliderect(rect) use the exact same colliderect() function!')" class="opt-btn p-4 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-center text-sm sm:text-base font-extrabold text-[#1A1A1A]">
+                        True
                     </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! Checking > WIDTH checks the right edge, not when the actor leaves the left side (< 0).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
-                        B) if actor.left &gt; WIDTH:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.right = 0
-                    </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! actor.y and HEIGHT control top-and-bottom wrapping, not left-to-right wrapping.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
-                        C) if actor.y &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.y = HEIGHT
-                    </button>
-                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! Setting actor.left = 0 keeps it stuck on the left edge instead of appearing on the right side (WIDTH).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold leading-relaxed">
-                        D) if actor.right &lt; 0:<br>&nbsp;&nbsp;&nbsp;&nbsp;actor.left = 0
+                    <button type="button" onclick="checkMCQ('q3', this, false, 'Wrong! It is actually True — because every Actor has a rectangular hitbox, colliderect() works for both another Actor and a Rect!')" class="opt-btn p-4 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-center text-sm sm:text-base font-extrabold text-[#1A1A1A]">
+                        False
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q3" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Choose the <code class="code-font">if</code> condition that wraps the actor from left (<code class="code-font">0</code>) to right (<code class="code-font">WIDTH</code>).</p>
+                    <p class="text-sm text-[#404048]">Tap True or False on the left to check your answer.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 4: DRAW A SQUARE WITH PARAMETER NAMES (NO VALUES)          -->
+        <!-- QUESTION 4: WIDTH OF THE ACTOR -> actor.width                       -->
         <!-- =================================================================== -->
         <section id="card-q4" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">4</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Drawing a Square </h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Finding the Actor's Width</h2>
                 </div>
                 <span id="status-q4" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">To draw a square (or rectangle) in Pygame Zero, what is the correct statement showing the <b>parameter names</b>?</p>
+            <p class="text-sm text-[#404048]">Which value/property helps me know the <b>width of an actor</b> in Pygame Zero?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
                 <!-- 4 Options -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! screen.draw.square() does not exist in Pygame Zero — we use Rect(x, y, width, height) with equal width and height.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) screen.draw.square(x, y, size, color)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! actor.x tells us the actor\'s horizontal position on the screen, not how wide it is.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        A) actor.x
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! We pass Rect(x, y, width, height) (where width and height are equal for a square) and color to screen.draw.rect()!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) screen.draw.rect(Rect(x, y, width, height), color)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! actor.height gives how tall the actor is, not its width.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        B) actor.height
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! screen.draw.circle() uses (x, y), radius, and color — not a square.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) screen.draw.circle((x, y), radius, color)
+                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! actor.left gives the coordinate of the left edge, not the total width.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        C) actor.left
                     </button>
-                    <button type="button" onclick="checkMCQ('q4', this, false, 'Wrong! draw.box() is not valid Pygame Zero syntax; use screen.draw.rect(Rect(x, y, width, height), color).')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) draw.box(x, y, side, color)
+                    <button type="button" onclick="checkMCQ('q4', this, true, 'Correct! actor.width directly gives the width of the actor in pixels!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
+                        D) actor.width
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q4" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the syntax with the right parameter names for drawing a square/rectangle.</p>
+                    <p class="text-sm text-[#404048]">Pick the property that gives the actor's width.</p>
                 </div>
             </div>
         </section>
 
 
         <!-- =================================================================== -->
-        <!-- QUESTION 5: COORDINATE VALUE OF ACTOR'S LEFT SIDE -> actor.left     -->
+        <!-- QUESTION 5: 3 VALID COLOR METHODS -> HEX CODE, RGB, STRING COLORS   -->
         <!-- =================================================================== -->
         <section id="card-q5" class="bg-white rounded-2xl border-2 border-[#EAE7FE] p-5 sm:p-6 shadow-2xs space-y-4">
             <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2.5">
                     <span class="w-7 h-7 rounded-lg bg-[#5E48C4] text-[#FFD071] font-bold text-sm flex items-center justify-center">5</span>
-                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">Actor's Left Edge Coordinate</h2>
+                    <h2 class="text-base sm:text-lg font-bold text-[#1A1A1A]">3 Ways to Fill Screen Colors</h2>
                 </div>
                 <span id="status-q5" class="text-xs font-bold px-3 py-1 rounded-full bg-[#F5F4FF] text-[#5E48C4]">Pick 1 option</span>
             </div>
 
-            <p class="text-sm text-[#404048]">Which keyword/property do we use to check the coordinate value of an <b>actor's left side</b>?</p>
+            <p class="text-sm text-[#404048]">Which option lists the <b>three valid ways</b> we can write colors to fill the screen in Pygame Zero?</p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch">
-                <!-- 4 Options -->
+                <!-- 4 Options (Each with 3 values) -->
                 <div class="space-y-2">
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.x gives the horizontal center of the actor, not its left edge.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        A) actor.x
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! Single numbers, True/False booleans, and empty lists are not valid color formats in Pygame Zero.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
+                        A) Single number, True/False boolean, Empty list
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.right gives the coordinate of the actor\'s right edge, not the left side.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        B) actor.right
+                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! In Pygame Zero, you can fill the screen using a Hex code (&quot;#5E48C4&quot;), RGB values ((255, 208, 113)), or Colors in string format (&quot;blue&quot;)!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
+                        B) Hex code, RGB, Colors in string format
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! actor.top gives the top edge Y coordinate of the actor.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        C) actor.top
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! Dictionaries and functions cannot be passed as colors to screen.fill().')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
+                        C) Dictionary pairs, Print statements, Decimal floats
                     </button>
-                    <button type="button" onclick="checkMCQ('q5', this, true, 'Correct! actor.left directly gives the X coordinate of the actor\'s left edge!')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] code-font text-xs sm:text-sm font-bold">
-                        D) actor.left
+                    <button type="button" onclick="checkMCQ('q5', this, false, 'Wrong! Actors, keyboard keys, and Rect sizes are not color values.')" class="opt-btn w-full text-left p-3 rounded-xl border-2 border-[#EAE7FE] bg-[#F5F4FF]/50 hover:border-[#5E48C4] text-xs sm:text-sm font-semibold">
+                        D) Actor names, Keyboard keys, Screen width
                     </button>
                 </div>
 
                 <!-- Right: Explanation Box -->
                 <div id="fb-q5" class="rounded-xl border-2 border-dashed border-[#EAE7FE] bg-[#F5F4FF]/50 p-4 flex flex-col justify-center">
                     <div class="text-xs font-bold uppercase tracking-wider text-[#5E48C4] mb-1">Explanation</div>
-                    <p class="text-sm text-[#404048]">Pick the property that gives the actor's left edge position.</p>
+                    <p class="text-sm text-[#404048]">Pick the group of 3 valid color methods used in Pygame Zero.</p>
                 </div>
             </div>
         </section>
@@ -283,7 +277,7 @@
             </div>
             <h3 class="text-2xl font-extrabold text-[#1A1A1A]">Awesome Work!</h3>
             <p class="text-sm sm:text-base text-[#404048] font-medium leading-relaxed">
-                You know keyboard.up, actor.y -= 5, screen wrap-around, Rect parameters, and actor.left!
+                You know colliderect(), update(), actor.width, and all 3 ways to fill colors on screen!
             </p>
             <div class="pt-2 flex justify-center gap-3">
                 <button type="button" onclick="fireConfetti()" class="px-5 py-2.5 rounded-xl bg-[#5E48C4] hover:bg-[#4A3AAD] text-white font-bold text-sm transition">
